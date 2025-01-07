@@ -1,20 +1,20 @@
-# FIRST, THE 2 COMMANDS
-ToBuffer("")
-exit
-these are basically it, the only 2 commands there are
-but i want to expand it, idk how or when
-# IF YOU WANT TO COLLABORATE
-this is the syntax i'd want:
-Let mut < -here goes the var name- > < -here the type- > : -here the value-
-// let mut <foo> <str> : "lol"
-this is how i'd want things
+# FIRST, THE 2 COMMANDS<br>
+ToBuffer("")<br>
+exit<br>
+these are basically it, the only 2 commands there are<br>
+but i want to expand it, idk how or when<br>
+# IF YOU WANT TO COLLABORATE<br>
+this is the syntax i'd want:<br>
+Let mut < -here goes the var name- > < -here the type- > : -here the value-<br>
+// let mut <foo> <str> : "lol"<br>
+this is how i'd want things<br>
 
-for function declarations:
-FUNCTION < -Func name- > : < -data type- > [
-
-
+for function declarations:<br>
+FUNCTION < -Func name- > : < -data type- > [<br>
+<br>
+<br>
 ]
-
+<br>
 // FUNCTION <foo> : <void>[] <br>
 Comments:<br>
 between ;;<br>
