@@ -15,21 +15,21 @@ FUNCTION < -Func name- > : < -data type- > [
 
 ]
 
-// FUNCTION <foo> : <void>[]
-Comments:
-between ;;
-;foo is a comment;
-and here is the list of data types
-**int 
-flt     FLOAT
-flt_l
-int_l // L means long. It should be 128 I think
-chr
-str    STRING
-u_int
-u_flt
-bol   BOOL
+// FUNCTION <foo> : <void>[] <br>
+Comments:<br>
+between ;;<br>
+;foo is a comment;<br>
+and here is the list of data types<br>
+**int <br>
+flt     FLOAT<br>
+flt_l<br>
+int_l // L means long. It should be 128 I think<br>
+chr<br>
+str    STRING<br>
+u_int<br>
+u_flt<br>
+bol   BOOL<br>
 
 **
 
-Comments should have their own line
+Comments should have their own line<br>
